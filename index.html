@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Module — проектирование и производство модульных каркасных конструкций нового поколения. Российское производство, современные технологии, надёжные дома.">
+    <title>Module — Модульные дома нового поколения</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <span class="logo__icon">⬡</span>
+                <span class="logo__text">MODULE</span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#about" class="nav__link">О нас</a></li>
+                    <li><a href="#advantages" class="nav__link">Преимущества</a></li>
+                    <li><a href="#projects" class="nav__link">Проекты</a></li>
+                    <li><a href="#team" class="nav__link">Команда</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="#contacts" class="btn btn--nav">Оставить заявку</a>
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero__bg"></div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+            <p class="hero__tag animate-on-scroll">Модульные конструкции нового поколения</p>
+            <h1 class="hero__title animate-on-scroll">
+                Строим будущее.<br>
+                <span class="hero__title--accent">Модуль за модулем.</span>
+            </h1>
+            <p class="hero__desc animate-on-scroll">
+                Проектируем и производим каркасные модульные дома с применением
+                передовых технологий. Российское производство, мировые стандарты качества.
+            </p>
+            <div class="hero__actions animate-on-scroll">
+                <a href="#contacts" class="btn btn--primary btn--lg">Оставить заявку</a>
+                <a href="#about" class="btn btn--outline btn--lg">Узнать больше</a>
+            </div>
+        </div>
+        <div class="hero__scroll-indicator">
+            <span>Листайте вниз</span>
+            <div class="hero__scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section__header animate-on-scroll">
+                <p class="section__tag">О компании</p>
+                <h2 class="section__title">Переосмысляем подход<br>к строительству</h2>
+            </div>
+            <div class="about__grid">
+                <div class="about__text animate-on-scroll">
+                    <p>
+                        <strong>Module</strong> — это команда инженеров, архитекторов и технологов,
+                        объединённых идеей создать модульные дома, которые не уступают
+                        капитальному строительству по качеству, но превосходят его по скорости
+                        возведения и энергоэффективности.
+                    </p>
+                    <p>
+                        Мы разрабатываем каркасные конструкции нового поколения,
+                        используя современные материалы и цифровое проектирование.
+                        Каждый модуль создаётся на заводе с точностью до миллиметра
+                        и собирается на площадке за считанные дни.
+                    </p>
+                    <p>
+                        Наша цель — запустить серийное производство в России
+                        и сделать качественное жильё доступным.
+                    </p>
+                </div>
+                <div class="about__stats animate-on-scroll">
+                    <div class="stat">
+                        <span class="stat__number">30+</span>
+                        <span class="stat__label">проектов в разработке</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">14</span>
+                        <span class="stat__label">дней — сборка дома</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">50+</span>
+                        <span class="stat__label">лет срок службы</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">A+</span>
+                        <span class="stat__label">класс энергоэффективности</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ADVANTAGES ===== -->
+    <section class="section advantages" id="advantages">
+        <div class="container">
+            <div class="section__header animate-on-scroll">
+                <p class="section__tag">Почему мы</p>
+                <h2 class="section__title">Преимущества<br>модульного строительства</h2>
+            </div>
+            <div class="advantages__grid">
+                <div class="advantage-card animate-on-scroll">
+                    <div class="advantage-card__icon">⚡</div>
+                    <h3 class="advantage-card__title">Скорость</h3>
+                    <p class="advantage-card__text">
+                        Сборка дома на участке за 2 недели.
+                        Производство модулей параллельно с подготовкой фундамента.
+                    </p>
+                </div>
+                <div class="advantage-card animate-on-scroll">
+                    <div class="advantage-card__icon">🏗️</div>
+                    <h3 class="advantage-card__title">Заводское качество</h3>
+                    <p class="advantage-card__text">
+                        Каждый модуль изготавливается в цеху с контролем качества
+                        на каждом этапе. Без зависимости от погоды.
+                    </p>
+                </div>
+                <div class="advantage-card animate-on-scroll">
+                    <div class="advantage-card__icon">🌿</div>
+                    <h3 class="advantage-card__title">Экологичность</h3>
+                    <p class="advantage-card__text">
+                        Минимум отходов при производстве.
+                        Энергоэффективные материалы и технологии утепления.
+                    </p>
+                </div>
+                <div class="advantage-card animate-on-scroll">
+                    <div class="advantage-card__icon">📐</div>
+                    <h3 class="advantage-card__title">Гибкость планировок</h3>
+                    <p class="advantage-card__text">
+                        Модульная система позволяет комбинировать блоки
+                        и создавать уникальные планировочные решения.
+                    </p>
+                </div>
+                <div class="advantage-card animate-on-scroll">
+                    <div class="advantage-card__icon">💰</div>
+                    <h3 class="advantage-card__title">Прозрачная цена</h3>
+                    <p class="advantage-card__text">
+                        Фиксированная стоимость проекта.
+                        Никаких скрытых платежей и неожиданных расходов.
+                    </p>
+                </div>
+                <div class="advantage-card animate-on-scroll">
+                    <div class="advantage-card__icon">🔧</div>
+                    <h3 class="advantage-card__title">Масштабируемость</h3>
+                    <p class="advantage-card__text">
+                        Дом можно расширить, добавив новые модули.
+                        Ваше жильё растёт вместе с вашими потребностями.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS GALLERY ===== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section__header animate-on-scroll">
+                <p class="section__tag">Наши проекты</p>
+                <h2 class="section__title">Модульные дома,<br>которые вдохновляют</h2>
+            </div>
+            <div class="projects__grid">
+                <div class="project-card project-card--wide animate-on-scroll" data-gallery="0">
+                    <div class="project-card__img-wrap">
+                        <img src="images/3d-rendering-house-model.jpg" alt="Современный модульный дом"
+                            class="project-card__img" loading="lazy">
+                        <div class="project-card__overlay">
+                            <span class="project-card__zoom-icon">⬡</span>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <h3 class="project-card__title">Скандинавский минимализм</h3>
+                        <p class="project-card__meta">120 м² · 3 модуля · Московская обл.</p>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-gallery="1">
+                    <div class="project-card__img-wrap">
+                        <img src="images/3d-rendering-isometric-house.jpg" alt="Изометрический вид дома"
+                            class="project-card__img" loading="lazy">
+                        <div class="project-card__overlay">
+                            <span class="project-card__zoom-icon">⬡</span>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <h3 class="project-card__title">Семейный коттедж</h3>
+                        <p class="project-card__meta">180 м² · 5 модулей · Тверская обл.</p>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-gallery="2">
+                    <div class="project-card__img-wrap">
+                        <img src="images/Без имени.jpg" alt="Модульный дом" class="project-card__img" loading="lazy">
+                        <div class="project-card__overlay">
+                            <span class="project-card__zoom-icon">⬡</span>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <h3 class="project-card__title">Архитектурное решение</h3>
+                        <p class="project-card__meta">110 м² · 3 модуля · Владимирская обл.</p>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-gallery="3">
+                    <div class="project-card__img-wrap">
+                        <img src="images/3d-rendering-wooden-house.jpg" alt="Деревянный модульный дом"
+                            class="project-card__img" loading="lazy">
+                        <div class="project-card__overlay">
+                            <span class="project-card__zoom-icon">⬡</span>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <h3 class="project-card__title">Лесное уединение</h3>
+                        <p class="project-card__meta">65 м² · 2 модуля · Калужская обл.</p>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-gallery="4">
+                    <div class="project-card__img-wrap">
+                        <img src="images/modern-office-space-with-futuristic-decor-furniture.jpg"
+                            alt="Интерьерное решение" class="project-card__img" loading="lazy">
+                        <div class="project-card__overlay">
+                            <span class="project-card__zoom-icon">⬡</span>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <h3 class="project-card__title">Панорамный интерьер</h3>
+                        <p class="project-card__meta">Светлые пространства · Open plan</p>
+                    </div>
+                </div>
+                <div class="project-card project-card--wide animate-on-scroll" data-gallery="5">
+                    <div class="project-card__img-wrap">
+                        <img src="images/photorealistic-house-with-wooden-architecture-timber-structure.jpg"
+                            alt="Фотореалистичный проект" class="project-card__img" loading="lazy">
+                        <div class="project-card__overlay">
+                            <span class="project-card__zoom-icon">⬡</span>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <h3 class="project-card__title">Дом с террасой</h3>
+                        <p class="project-card__meta">145 м² · 4 модуля · Ленинградская обл.</p>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll" data-gallery="6">
+                    <div class="project-card__img-wrap">
+                        <img src="images/ai-generated-house-design.jpg" alt="Концепт дизайн" class="project-card__img"
+                            loading="lazy">
+                        <div class="project-card__overlay">
+                            <span class="project-card__zoom-icon">⬡</span>
+                        </div>
+                    </div>
+                    <div class="project-card__info">
+                        <h3 class="project-card__title">Вечерний уют</h3>
+                        <p class="project-card__meta">95 м² · 3 модуля · Подмосковье</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LIGHTBOX MODAL ===== -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox__close" id="lightbox-close" aria-label="Закрыть">&times;</button>
+        <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Предыдущее">&#8249;</button>
+        <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Следующее">&#8250;</button>
+        <div class="lightbox__content">
+            <img src="" alt="" class="lightbox__img" id="lightbox-img">
+            <div class="lightbox__caption" id="lightbox-caption"></div>
+        </div>
+        <div class="lightbox__counter" id="lightbox-counter"></div>
+    </div>
+
+    <!-- ===== TEAM ===== -->
+    <section class="section team" id="team">
+        <div class="container">
+            <div class="section__header animate-on-scroll">
+                <p class="section__tag">Наша команда</p>
+                <h2 class="section__title">Люди, которые<br>создают будущее</h2>
+            </div>
+            <div class="team__grid">
+                <div class="team-card animate-on-scroll">
+                    <div class="team-card__photo">
+                        <div class="team-card__placeholder">АИ</div>
+                    </div>
+                    <h3 class="team-card__name">Алексей Иванов</h3>
+                    <p class="team-card__role">Основатель и CEO</p>
+                    <p class="team-card__desc">Более 15 лет опыта в строительной отрасли. Визионер модульного
+                        строительства.</p>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-card__photo">
+                        <div class="team-card__placeholder">МК</div>
+                    </div>
+                    <h3 class="team-card__name">Мария Козлова</h3>
+                    <p class="team-card__role">Главный архитектор</p>
+                    <p class="team-card__desc">Автор уникальных модульных решений. Опыт проектирования свыше 10 лет.</p>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-card__photo">
+                        <div class="team-card__placeholder">ДС</div>
+                    </div>
+                    <h3 class="team-card__name">Дмитрий Соколов</h3>
+                    <p class="team-card__role">Инженер-конструктор</p>
+                    <p class="team-card__desc">Разрабатывает каркасные системы. Эксперт в области прочности и
+                        надёжности.</p>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-card__photo">
+                        <div class="team-card__placeholder">ЕВ</div>
+                    </div>
+                    <h3 class="team-card__name">Елена Волкова</h3>
+                    <p class="team-card__role">Руководитель производства</p>
+                    <p class="team-card__desc">Контролирует качество на каждом этапе. Оптимизирует производственные
+                        процессы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACTS ===== -->
+    <section class="section contacts" id="contacts">
+        <div class="container">
+            <div class="section__header animate-on-scroll">
+                <p class="section__tag">Свяжитесь с нами</p>
+                <h2 class="section__title">Оставьте заявку<br>и мы свяжемся с вами</h2>
+            </div>
+            <div class="contacts__grid">
+                <form class="contact-form animate-on-scroll" name="contact" method="POST" data-netlify="true"
+                    netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="contact">
+                    <p class="hidden" aria-hidden="true">
+                        <label>Не заполняйте: <input name="bot-field"></label>
+                    </p>
+                    <div class="form-group">
+                        <label for="name" class="form-label">Ваше имя</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Как к вам обращаться?"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Телефон</label>
+                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="+7 (___) ___-__-__"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Сообщение</label>
+                        <textarea id="message" name="message" class="form-input form-textarea"
+                            placeholder="Расскажите о вашем проекте..." rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--lg btn--full">Отправить заявку</button>
+                    <p class="form-note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+                </form>
+                <div class="contacts__info animate-on-scroll">
+                    <div class="contact-block">
+                        <h3 class="contact-block__title">Контактные данные</h3>
+                        <p class="contact-block__item">
+                            <span class="contact-block__icon">📧</span>
+                            <a href="mailto:info@module-house.ru">info@module-house.ru</a>
+                        </p>
+                        <p class="contact-block__item">
+                            <span class="contact-block__icon">📱</span>
+                            <a href="tel:+79001234567">+7 (900) 123-45-67</a>
+                        </p>
+                        <p class="contact-block__item">
+                            <span class="contact-block__icon">📍</span>
+                            <span>Москва, Россия</span>
+                        </p>
+                    </div>
+                    <div class="contact-block">
+                        <h3 class="contact-block__title">Мы в соцсетях</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Telegram">TG</a>
+                            <a href="#" class="social-link" aria-label="VKontakte">VK</a>
+                            <a href="#" class="social-link" aria-label="YouTube">YT</a>
+                        </div>
+                    </div>
+                    <div class="contact-block">
+                        <h3 class="contact-block__title">Режим работы</h3>
+                        <p class="contact-block__item">Пн—Пт: 9:00 — 18:00</p>
+                        <p class="contact-block__item">Сб—Вс: по записи</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__logo">
+                <span class="logo__icon">⬡</span>
+                <span class="logo__text">MODULE</span>
+            </div>
+            <p class="footer__copy">&copy; 2026 Module. Все права защищены.</p>
+            <div class="footer__links">
+                <a href="#about">О нас</a>
+                <a href="#advantages">Преимущества</a>
+                <a href="#projects">Проекты</a>
+                <a href="#team">Команда</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
